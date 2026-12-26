@@ -2,13 +2,13 @@
 	"versions": [
 		{
 			"name": "Alpha v0.6",
-			"tab": "Releases",
+			"tab": "Beta Releases",
 			"file": "0.6.pck",
 			"notes": ["5 more floors in Chapter 1", "More time before the gas reaches the top"]
 		},
 		{
 			"name": "Alpha v0.5",
-			"tab": "Releases",
+			"tab": "Beta Releases",
 			"file": "0.5.pck",
 			"notes": ["Fixed Multiple Bugs"]
 		}
