@@ -1,0 +1,10 @@
+{
+	"versions": [
+		{
+			"name": "Alpha v0.5",
+			"tab": "Releases",
+			"file": "0.5.pck",
+			"notes": ["Fixed Multiple Bugs"]
+		}
+	]
+}
